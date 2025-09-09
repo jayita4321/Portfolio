@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Jayita Pal</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { display: flex; min-height: 100vh; }
+
+    /* Left Panel */
+    .left-panel {width: 30%; background: #2c2c2c; color: #fff; padding: 20px;display: flex; flex-direction: column; align-items: center;
+    }
+    .profile-pic {
+      width: 150px; height: 150px; border-radius: 50%;background: #ff9800; margin-bottom: 20px; overflow: hidden;display: flex; align-items: center; justify-content: center;font-size: 14px; color: #fff;
+    }
+    .section { margin: 30px 0; width: 100%; }
+    .section h2 {
+      background: #ff9800; padding: 8px; text-align: center;border-radius: 5px; font-size: 18px;
+    }
+    .section ul { list-style: none; padding: 10px; }
+    .section ul li { margin: 10px 0; font-size: 14px; }
+
+    /* Right Panel */
+    .right-panel { flex: 1; background: #f7f7f7; padding: 40px; }
+    .header h1 { font-size: 32px; color: #333; }
+    .header h3 { font-size: 18px; color: #777; margin-bottom: 20px; }
+    .box { margin: 30px 0; }
+    .box h2 {
+      color: #ff9800; font-size: 22px; margin-bottom: 10px;border-bottom: 2px solid #ddd; display: inline-block;
+    }
+    .box p, .box li { font-size: 15px; color: #444; line-height: 1.6; }
+    .job { margin-bottom: 15px; }
+    .skills span {
+      display: inline-block; background: #ff9800; color: #fff;padding: 6px 12px; margin: 5px; border-radius: 15px; font-size: 13px;
+    }
+    .section ul li a {
+       color: #fff;text-decoration: none;
+    }
+
+    .section ul li a:hover {
+       text-decoration: underline;color: #ff9800;
+    }
+    footer {
+      text-align: center; padding: 10px; background: #2c2c2c; color: #fff; position: fixed; bottom: 0; width: 100%;
+    }
+
+
+    /* Responsive */
+    @media(max-width: 900px) {
+      body { flex-direction: column; }
+      .left-panel { width: 100%; flex-direction: row; flex-wrap: wrap; justify-content: center; }
+      .right-panel { width: 100%; padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Left Panel -->
+  <div class="left-panel">
+    <div class="profile-pic">
+    <img src="Photo.jpg" alt="Jayita Pal" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+
+    <div class="section">
+      <h2>Contact Me</h2>
+      <ul>
+        <li>📞 8264646807</li>
+        <li>📧 jayitapal@gmail.com</li>
+        <li>📍 West Bengal, India</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <ul>
+        <li>Currently pursuing B.Tech in CSE (2nd Year)- 2025</li>
+        <li>12th Pass – 2022</li>
+        <li>10th Pass – 2020</li>
+      </ul>
+    </div>
+
+    <div class="section">
+       <h2>Certificates</h2>
+       <ul>
+        <li><a href="Python.png" target="_blank">Python Programming Course</a></li>
+        <li><a href="AI.png" target="_blank">Introduction to Artificial Intelligence(AI)</a></li>
+        <li><a href="FED.png" target="_blank">Introduction to Front-End Development</a></li>
+        <li><a href="Gen AI.png" target="_blank">Generative AI Course with LangChain and Hugging Face</a></li>
+       </ul>
+    </div>
+
+  </div>
+
+  <!-- Right Panel -->
+  <div class="right-panel">
+    <div class="header">
+      <h1>Jayita Pal</h1>
+      <h3>Computer Science & Engineering Student</h3>
+    </div>
+
+    <div class="box">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate and motivated Computer Science Engineering student with strong foundations in programming and web development.Currently exploring advanced concepts such as Object-Oriented Programming in Java,React Native, and Node.js, while consistently practicing Data Structures and Algorithms to strengthen problem-solving skills.
+      </p>
+    </div>
+
+    <div class="box">
+      <h2>Job Experience</h2>
+      <p>No professional job experience yet. Actively building projects and gaining hands-on skills during academic journey.</p>
+    </div>
+
+    <div class="box">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>C</span>
+        <span>C++</span>
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java (OOPs)</span>
+        <span>React Native</span>
+        <span>Node.js</span>
+        <span>Data Structures & Algorithms</span>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Projects</h2>
+        <ul>
+        <li>
+        <strong><a href="Indian State.png" target="_blank">
+        Indian States Info Web App
+        </a></strong> – A college project developed using HTML, CSS, and JavaScript to display cultural, geographical, and historical details about Indian states in an interactive format.
+        </li>
+        <li>
+        <strong><a href="https://flicksy-516e4.web.app" target="_blank">
+        Flicksy – Online Movie Info Platform
+        </a></strong> – A web application that looks like an online movie streaming platform. 
+      It integrates with the <strong>TMDB API</strong> to fetch details such as movie posters, 
+      release date, cast, ratings, and descriptions.  
+      (⚠️ Actual movie playback is not provided due to copyright restrictions.)
+        </li>
+        <li>
+        <strong><a href="https://brew-and-bite-3bf02.web.app/" target="_blank">
+        Brew & Bite
+        </a></strong> – Brew & Bite is a café-themed web project that showcases a digital menu with smooth navigation and a modern design, simulating an online food ordering experience.
+        </li>
+        <li>
+        <strong><a href="Landing.png" target="_blank">
+        Institution Landing Page
+        </a></strong> – This is a web application project designed as an institutional landing page for NMAM Institute of Technology. It features department details, student resources, and a contact section, built to showcase a simple, responsive, and user-friendly design
+        </li>
+        <li>
+        <strong><a href="https://hackerrank.com/jayitapal05" target="_blank">
+        DSA Practice
+        </a></strong> – Regular problem-solving on HackerRank focusing on algorithms, recursion, and competitive programming.
+        </li>
+        </ul>
+    </div>
+
+  </div>
+  <footer>
+<p>&copy; 2025 Jayita Pal. All rights reserved. </p>
+</footer>
+</body>
+</html>
